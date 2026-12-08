@@ -13,10 +13,22 @@ class Solution {
         }
         boolean[] vis = new boolean[n]; // false
         vis[start] = true;
-        bfs(start,adj,vis,end);
+        //bfs(start,adj,vis,end);
+        dfs(start,adj,vis,end);
         return vis[end];
         
     }
+    private void dfs(int curr, List<List<Integer>> adj, boolean[] vis, int end) {
+    vis[curr] = true; // Mark visited first!
+    if (curr == end) return;
+    
+    for (int neighbor : adj.get(curr)) {
+        if (!vis[neighbor]) {
+            dfs(neighbor, adj, vis, end);
+        }
+    }
+}
+    // bfs ......................................................................
     private void bfs(int start, List<List<Integer>> adj, boolean [] vis, int end ){
         Queue<Integer> q=new LinkedList<>();
         q.add(start);
