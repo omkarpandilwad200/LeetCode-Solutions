@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0669-trim-a-binary-search-tree](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0669-trim-a-binary-search-tree) |
+| [0684-redundant-connection](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0684-redundant-connection) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0841-keys-and-rooms](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0841-keys-and-rooms) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/1305-all-elements-in-two-binary-search-trees) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0684-redundant-connection) |
 | [1971-find-if-path-exists-in-graph](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Backtracking
 |  |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0684-redundant-connection) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0841-keys-and-rooms](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
@@ -305,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0684-redundant-connection) |
 | [0841-keys-and-rooms](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/omkarpandilwad200/LeetCode-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Floyd's Cycle Finding Algorithm
